@@ -1,1 +1,1 @@
-console,localStorage(`hallenge 01`);
+console.log(`challenge 01`);
